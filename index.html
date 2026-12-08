@@ -145,6 +145,7 @@
 
     <!-- HEADER / NAVIGATION -->
     <header class="sticky top-0 z-50 w-full bg-offwhite/90 backdrop-blur-md border-b border-lavender/60 transition-all duration-300">
+        <p class="bg-amber-100 text-amber-900 text-[11px] font-bold text-center px-4 py-1.5">Prototipe tugas kuliah: harga masih estimasi, pembayaran dan notifikasi hanya simulasi.</p>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 
@@ -178,6 +179,11 @@
                         <span>Mulai Sekarang</span>
                         <i class="fa-solid fa-arrow-right text-xs"></i>
                     </a>
+                </div>
+
+                <div class="flex items-center gap-1 ml-auto md:ml-0 md:order-last">
+                    <button onclick="openMyOrders()" aria-label="Pesanan Saya" title="Pesanan Saya" class="p-2.5 rounded-xl text-plum hover:bg-lavender-soft"><i class="fa-solid fa-receipt text-lg"></i></button>
+                    <button onclick="openNotifications()" aria-label="Notifikasi" title="Notifikasi" class="relative p-2.5 rounded-xl text-plum hover:bg-lavender-soft"><i class="fa-solid fa-bell text-lg"></i><span class="notif-badge hidden absolute top-0.5 right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-red-600 text-white text-[10px] font-bold flex items-center justify-center">0</span></button>
                 </div>
 
                 <!-- Mobile Hamburger Button -->
@@ -244,7 +250,7 @@
                     <div class="pt-4 border-t border-lavender/60 flex items-start gap-3 text-xs sm:text-sm text-plum/70 max-w-xl">
                         <i class="fa-solid fa-shield-halved text-purple-brand text-base mt-0.5 shrink-0"></i>
                         <p>
-                            <strong class="font-bold text-plum">Akses Resmi & Transparan:</strong> Produktif bersama teknologi, dengan akses yang transparan dan sesuai ketentuan layanan dari masing-masing penyedia software.
+                            <strong class="font-bold text-plum">Akses Resmi & Transparan:</strong> Produktif bersama teknologi, dengan rincian biaya yang transparan. Skema ditargetkan mengikuti ketentuan tiap penyedia dan masih divalidasi.
                         </p>
                     </div>
                 </div>
@@ -255,7 +261,7 @@
                         
                         <div class="flex justify-between items-center mb-6">
                             <span class="text-xs font-bold uppercase tracking-wider text-purple-brand font-condensed">EKOSISTEM TOOL BELAJAR</span>
-                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold">✓ Informasi Tersedia</span>
+                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold">Harga estimasi</span>
                         </div>
 
                         <div class="grid grid-cols-2 gap-4 mb-6">
@@ -270,7 +276,7 @@
                                     <p class="text-[11px] text-plum/80 mt-1 leading-snug">Rp 36.500 / bln</p>
                                 </div>
                                 <div class="mt-4 flex items-center justify-between">
-                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">Hemat 72%</span>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">Estimasi</span>
                                     <span class="px-2 py-0.5 rounded-full bg-lavender-soft text-purple-brand text-[10px] font-bold">Desain</span>
                                 </div>
                             </div>
@@ -285,7 +291,7 @@
                                     <p class="text-[11px] text-plum/80 mt-1 leading-snug">Rp 24.000 / bln</p>
                                 </div>
                                 <div class="mt-4 flex items-center justify-between">
-                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">Hemat 92%</span>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">Estimasi</span>
                                     <span class="px-2 py-0.5 rounded-full bg-lavender-soft text-purple-brand text-[10px] font-bold">AI Assistant</span>
                                 </div>
                             </div>
@@ -300,7 +306,7 @@
                                     <p class="text-[11px] text-plum/80 mt-1 leading-snug">Rp 191.000 / bln</p>
                                 </div>
                                 <div class="mt-4 flex items-center justify-between">
-                                    <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200 text-[10px] font-bold">Hemat 59%</span>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200 text-[10px] font-bold">Estimasi</span>
                                     <span class="px-2 py-0.5 rounded-full bg-lavender-soft text-purple-brand text-[10px] font-bold">Menulis</span>
                                 </div>
                             </div>
@@ -315,7 +321,7 @@
                                     <p class="text-[11px] text-plum/80 mt-1 leading-snug">Rp 10.000 / bln</p>
                                 </div>
                                 <div class="mt-4 flex items-center justify-between">
-                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">Hemat 94%</span>
+                                    <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">Estimasi</span>
                                     <span class="px-2 py-0.5 rounded-full bg-lavender-soft text-purple-brand text-[10px] font-bold">Workspace</span>
                                 </div>
                             </div>
@@ -397,7 +403,7 @@
                                 <i class="fa-solid fa-palette"></i>
                             </div>
                             <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200 flex items-center gap-1">
-                                <span>✓</span> Informasi Tersedia
+                                Harga estimasi
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-plum">Canva Pro</h3>
@@ -405,12 +411,12 @@
                         <p class="text-xs text-plum/75 mt-3 leading-relaxed">Bantu wujudkan desain presentasi, poster tugas, dan konten kreatif media sosial secara intuitif.</p>
 
                         <div class="mt-4 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200/60 flex items-center justify-between text-xs font-bold text-emerald-800">
-                            <span>Harga Toolpool Campus:</span>
+                            <span>Estimasi harga paket:</span>
                             <span class="px-2.5 py-1 rounded-md bg-emerald-700 text-white text-xs font-black">Rp 36.500 / bln</span>
                         </div>
 
                         <ul class="mt-4 space-y-1.5 text-xs text-plum/70">
-                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga Resmi: Rp 130.000 / bln</li>
+                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga acuan: Rp 130.000 / bln</li>
                             <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Ratusan ribu template premium</li>
                             <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Penghapus Latar Belakang AI</li>
                         </ul>
@@ -436,7 +442,7 @@
                                 <i class="fa-solid fa-robot"></i>
                             </div>
                             <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200 flex items-center gap-1">
-                                <span>✓</span> Informasi Tersedia
+                                Harga estimasi
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-plum">ChatGPT Premium</h3>
@@ -444,14 +450,14 @@
                         <p class="text-xs text-plum/75 mt-3 leading-relaxed">Eksplorasi ide, brainstorming, riset tugas kuliah, dan dukungan logika pemrograman.</p>
 
                         <div class="mt-4 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200/60 flex items-center justify-between text-xs font-bold text-emerald-800">
-                            <span>Harga Toolpool Campus:</span>
+                            <span>Estimasi harga paket:</span>
                             <span class="px-2.5 py-1 rounded-md bg-emerald-700 text-white text-xs font-black">Rp 24.000 / bln</span>
                         </div>
 
                         <ul class="mt-4 space-y-1.5 text-xs text-plum/70">
-                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga Resmi: Rp 310.000 / bln</li>
-                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Model GPT-4o & akses prioritas</li>
-                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Analisis data & DALL-E</li>
+                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga acuan: Rp 310.000 / bln</li>
+                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Asisten AI untuk riset & menulis</li>
+                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Analisis data & pembuatan gambar</li>
                         </ul>
                     </div>
 
@@ -475,7 +481,7 @@
                                 <i class="fa-solid fa-pen-nib"></i>
                             </div>
                             <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200 flex items-center gap-1">
-                                <span>✓</span> Informasi Tersedia
+                                Harga estimasi
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-plum">Grammarly Pro</h3>
@@ -483,12 +489,12 @@
                         <p class="text-xs text-plum/75 mt-3 leading-relaxed">Bantu tingkatkan kejelasan, nada bahasa, dan tata tulisan akademis & esai.</p>
 
                         <div class="mt-4 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200/60 flex items-center justify-between text-xs font-bold text-emerald-800">
-                            <span>Harga Toolpool Campus:</span>
+                            <span>Estimasi harga paket:</span>
                             <span class="px-2.5 py-1 rounded-md bg-emerald-700 text-white text-xs font-black">Rp 191.000 / bln</span>
                         </div>
 
                         <ul class="mt-4 space-y-1.5 text-xs text-plum/70">
-                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga Resmi: Rp 468.000 / bln</li>
+                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga acuan: Rp 468.000 / bln</li>
                             <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Pengecekan tata bahasa lanjutan</li>
                             <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Pemeriksaan plagiarisme</li>
                         </ul>
@@ -514,7 +520,7 @@
                                 <i class="fa-solid fa-cube"></i>
                             </div>
                             <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200 flex items-center gap-1">
-                                <span>✓</span> Informasi Tersedia
+                                Harga estimasi
                             </span>
                         </div>
                         <h3 class="text-xl font-extrabold text-plum">Notion Pro (Tim)</h3>
@@ -522,12 +528,12 @@
                         <p class="text-xs text-plum/75 mt-3 leading-relaxed">Atur catatan kuliah, jadwal proyek kelompok, dan database riset dalam satu tempat.</p>
 
                         <div class="mt-4 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200/60 flex items-center justify-between text-xs font-bold text-emerald-800">
-                            <span>Harga Toolpool Campus:</span>
+                            <span>Estimasi harga paket:</span>
                             <span class="px-2.5 py-1 rounded-md bg-emerald-700 text-white text-xs font-black">Rp 10.000 / bln</span>
                         </div>
 
                         <ul class="mt-4 space-y-1.5 text-xs text-plum/70">
-                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga Resmi: Rp 187.000 / bln</li>
+                            <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Harga acuan: Rp 187.000 / bln</li>
                             <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Unggahan file tanpa batas ukuran</li>
                             <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-purple-brand text-[10px]"></i> Kolaborasi anggota tim</li>
                         </ul>
@@ -580,7 +586,7 @@
                 </div>
 
                 <div class="p-8 rounded-3xl bg-white border border-lavender shadow-card relative">
-                    <span class="ext-4xl font-black text-purple-brand font-condensed absolute top-6 right-6">02</span>
+                    <span class="text-4xl font-black text-purple-brand font-condensed absolute top-6 right-6">02</span>
                     <div class="w-14 h-14 rounded-2xl bg-lavender-soft text-purple-brand flex items-center justify-center text-2xl mb-6">
                         <i class="fa-solid fa-sliders"></i>
                     </div>
@@ -591,13 +597,13 @@
                 </div>
 
                 <div class="p-8 rounded-3xl bg-white border border-lavender shadow-card relative">
-                    <span class="ext-4xl font-black text-purple-brand font-condensed absolute top-6 right-6">03</span>
+                    <span class="text-4xl font-black text-purple-brand font-condensed absolute top-6 right-6">03</span>
                     <div class="w-14 h-14 rounded-2xl bg-lavender-soft text-purple-brand flex items-center justify-center text-2xl mb-6">
                         <i class="fa-solid fa-paper-plane"></i>
                     </div>
                     <h3 class="text-xl font-extrabold text-plum mb-2">Ikuti Proses Resmi</h3>
                     <p class="text-sm text-plum/75 leading-relaxed">
-                        Lengkapi Email pribadi pendaftar dan selesaikan pemesanan. Akses premium akan dikirimkan langsung ke Email Anda.
+                        Isi email tiap anggota, lalu masing-masing membayar bagiannya. Setelah grup lunas, undangan akses dikirim ke email pribadi.
                     </p>
                 </div>
 
@@ -681,7 +687,7 @@
                     TAHU BIAYANYA, PAHAM PILIHANNYA.
                 </h2>
                 <p class="text-base sm:text-lg text-plum/75 leading-relaxed">
-                    Pelajari bagaimana estimasi biaya per orang dihitung secara adil dan terstruktur berdasarkan paket resmi dari penyedia layanan.
+                    Pelajari bagaimana estimasi biaya per orang dihitung secara adil dan terstruktur dengan angka perkiraan yang masih perlu divalidasi ke penyedia layanan.
                 </p>
             </div>
 
@@ -724,7 +730,7 @@
                                 <label class="block text-xs font-bold text-plum/70 tracking-wider uppercase">
                                     2. KUOTA ANGGOTA RESMI PAKET
                                 </label>
-                                <span class="text-xs font-semibold text-purple-brand">Makin banyak anggota, makin murah per orang!</span>
+                                <span class="text-xs font-semibold text-purple-brand">Diskon 5% mulai 3 anggota</span>
                             </div>
                             <div class="flex items-center gap-4">
                                 <div class="flex-1 bg-offwhite p-3.5 rounded-2xl border border-lavender/80 flex items-center">
@@ -736,14 +742,14 @@
                             </div>
                             <p class="text-[11px] text-plum/80 mt-2 flex items-center gap-1">
                                 <i class="fa-solid fa-users text-purple-brand"></i>
-                                <span>Diskon efisiensi grup terpasang otomatis seiring bertambahnya kuota.</span>
+                                <span>Diskon grup 5% terpasang otomatis untuk 3 sampai 5 anggota.</span>
                             </p>
                         </div>
 
                         <div class="p-5 rounded-2xl bg-lavender-light/50 border border-lavender/80 space-y-1">
-                            <h4 class="text-xs font-bold text-plum">Skema Terverifikasi</h4>
+                            <h4 class="text-xs font-bold text-plum">Harga Masih Estimasi</h4>
                             <p class="text-xs text-plum/70 leading-relaxed">
-                                Harga diambil dari rincian resmi dan dikonversi untuk keterjangkauan akses belajar bersama.
+                                Harga dan ketentuan paket tiap penyedia masih dalam proses validasi.
                             </p>
                         </div>
                     </div>
@@ -762,7 +768,7 @@
 
                             <div class="space-y-4 text-xs sm:text-sm">
                                 <div class="flex justify-between items-center text-lavender/80">
-                                    <span>Harga Resmi (Beli Sendiri):</span>
+                                    <span>Harga Acuan (Beli Sendiri):</span>
                                     <strong id="simTotalPackage" class="font-extrabold text-white text-base">Rp 130.000 / bln</strong>
                                 </div>
 
@@ -772,8 +778,8 @@
                                 </div>
 
                                 <div class="flex justify-between items-center text-lavender/80">
-                                    <span>Biaya Platform/Verifikasi:</span>
-                                    <strong class="font-bold text-emerald-400 text-sm">Rp 0 (Prototipe)</strong>
+                                    <span>Biaya Layanan per Orang:</span>
+                                    <strong class="font-bold text-emerald-400 text-sm">Rp 4.000</strong>
                                 </div>
                             </div>
 
@@ -789,7 +795,7 @@
 
                             <div class="mt-8 pt-4 border-t border-white/10">
                                 <p class="text-[10px] text-lavender/80 italic leading-normal">
-                                    *Catatan: Harga langsung terjangkau berkat pembagian skema akses tim resmi.
+                                    *Estimasi sudah termasuk diskon grup dan biaya layanan Rp4.000.
                                 </p>
                             </div>
 
@@ -879,17 +885,20 @@
                     <div class="p-4 rounded-2xl bg-lavender-soft/60 border border-lavender space-y-1 text-xs">
                         <div class="flex justify-between font-semibold text-plum">
                             <span>Estimasi Total Biaya Pemesanan:</span>
-                            <span id="orderSummaryTotal" class="text-sm font-black text-plum">Rp 104.025</span>
+                            <span id="orderSummaryTotal" class="text-sm font-black text-plum">Rp 116.025</span>
                         </div>
                         <div id="orderDiscountBadge" class="text-[11px] text-emerald-700 font-bold">
                             ✔ Diskon 5% otomatis terpasang untuk pemesanan 3+ anggota!
                         </div>
+                        <div class="text-[11px] text-plum/70">Sudah termasuk biaya layanan Rp4.000 per orang.</div>
                     </div>
 
+                    <p id="orderError" role="alert" class="hidden text-xs font-bold text-red-700"></p>
+
                     <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-                        <span class="text-[11px] text-plum/80 italic">*Konfirmasi instruksi akan dikirimkan ke Email & WhatsApp Anda.</span>
+                        <span class="text-[11px] text-plum/80 italic">*Prototipe: data hanya tersimpan di browser ini. Pakai data contoh.</span>
                         <button type="submit" class="gradient-btn w-full sm:w-auto text-white font-bold px-8 py-3.5 rounded-xl text-sm shadow-md flex items-center justify-center gap-2">
-                            <span>Kirim Pemesanan Sekarang</span>
+                            <span>Lanjut ke Pembayaran</span>
                         </button>
                     </div>
                 </form>
@@ -1057,12 +1066,12 @@
                 </div>
 
                 <div class="p-4 rounded-2xl bg-lavender-soft/60 border border-lavender space-y-1">
-                    <span class="text-[11px] font-bold text-purple-brand block uppercase">BIAYA TOOLPOOL CAMPUS:</span>
+                    <span class="text-[11px] font-bold text-purple-brand block uppercase">ESTIMASI UNTUK 1 ORANG (TERMASUK LAYANAN):</span>
                     <div class="flex items-baseline gap-2">
-                        <span id="modalCampusPrice" class="text-2xl font-black text-plum">Rp 36.500</span>
+                        <span id="modalCampusPrice" class="text-2xl font-black text-plum">Rp 40.500</span>
                         <span class="text-xs font-semibold text-plum/80">/ orang / bulan</span>
                     </div>
-                    <span id="modalOriginalPrice" class="text-[11px] text-plum/80 line-through block">Harga Resmi: Rp 130.000/bln</span>
+                    <span id="modalOriginalPrice" class="text-[11px] text-plum/80 line-through block">Harga acuan: Rp 130.000/bln</span>
                 </div>
             </div>
 
@@ -1084,16 +1093,12 @@
                     <i class="fa-solid fa-user-lock"></i>
                 </div>
                 <h3 class="text-2xl font-bold text-plum font-condensed">MASUK AKUN</h3>
-                <p class="text-xs text-plum/80 mt-1">Masuk dengan Email terdaftar Anda.</p>
+                <p class="text-xs text-plum/80 mt-1">Login demo: cukup email contoh, tanpa kata sandi.</p>
             </div>
             <form onsubmit="handleAuthSim(event)" class="space-y-4">
                 <div>
                     <label class="block text-xs font-bold text-plum/80 mb-1">Email Pribadi</label>
                     <input type="email" required placeholder="nama@gmail.com" class="w-full px-4 py-2.5 bg-offwhite border border-lavender rounded-xl text-sm focus:outline-none focus:border-purple-brand">
-                </div>
-                <div>
-                    <label class="block text-xs font-bold text-plum/80 mb-1">Kata Sandi</label>
-                    <input type="password" required placeholder="••••••••" class="w-full px-4 py-2.5 bg-offwhite border border-lavender rounded-xl text-sm focus:outline-none focus:border-purple-brand">
                 </div>
                 <button type="submit" class="w-full gradient-btn text-white font-bold py-3 rounded-xl text-sm shadow-md">
                     Masuk Sekarang
@@ -1107,7 +1112,7 @@
         <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-lavender shadow-floating relative">
             <button onclick="closeModal('privacyModal')" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-offwhite text-plum font-bold flex items-center justify-center">✕</button>
             <h3 class="text-xl font-bold text-plum mb-4 font-condensed">KEBIJAKAN PRIVASI</h3>
-            <p class="text-xs text-plum/80 leading-relaxed">Email pribadi yang Anda masukkan hanya digunakan untuk tujuan pengiriman lisensi/akses tools premium yang Anda pesan.</p>
+            <p class="text-xs text-plum/80 leading-relaxed">Ini prototipe. Nama, email, dan nomor yang diisi hanya tersimpan di browser perangkat ini, tidak dikirim ke server mana pun, dan bisa dihapus lewat menu Pesanan Saya.</p>
         </div>
     </div>
 
@@ -1115,12 +1120,38 @@
         <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-lavender shadow-floating relative">
             <button onclick="closeModal('termsModal')" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-offwhite text-plum font-bold flex items-center justify-center">✕</button>
             <h3 class="text-xl font-bold text-plum mb-4 font-condensed">SYARAT & KETENTUAN</h3>
-            <p class="text-xs text-plum/80 leading-relaxed">Maksimal 5 orang dalam satu transaksi pemesanan. Diskon 5% berlaku otomatis untuk 3 anggota ke atas.</p>
+            <p class="text-xs text-plum/80 leading-relaxed">Maksimal 5 orang dalam satu transaksi pemesanan. Diskon 5% berlaku otomatis untuk 3 anggota ke atas. Biaya layanan Rp4.000 per orang. Seluruh pembayaran di prototipe ini hanya simulasi.</p>
+        </div>
+    </div>
+
+    <div id="checkoutModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-plum/60 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 border border-lavender shadow-floating relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('checkoutModal')" aria-label="Tutup" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-offwhite text-plum font-bold flex items-center justify-center">✕</button>
+            
+            <div id="checkoutBody" class="space-y-4"></div>
+        </div>
+    </div>
+
+    <div id="notifModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-plum/60 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 border border-lavender shadow-floating relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('notifModal')" aria-label="Tutup" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-offwhite text-plum font-bold flex items-center justify-center">✕</button>
+            <h3 class="text-xl font-bold text-plum mb-4 font-condensed">NOTIFIKASI</h3>
+            <div id="notifList" class="space-y-2"></div>
+        </div>
+    </div>
+
+    <div id="ordersModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-plum/60 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 border border-lavender shadow-floating relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal('ordersModal')" aria-label="Tutup" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-offwhite text-plum font-bold flex items-center justify-center">✕</button>
+            <h3 class="text-xl font-bold text-plum mb-4 font-condensed">PESANAN SAYA</h3>
+            <div id="ordersList" class="space-y-2"></div>
+            <p id="resetConfirm" class="hidden mt-3 text-xs font-bold text-red-700">Klik sekali lagi untuk menghapus semua data demo.</p>
+            <button onclick="resetDemo()" class="mt-3 w-full text-xs font-bold text-plum/60 underline">Hapus data demo</button>
         </div>
     </div>
 
     <!-- TOAST CONTAINER -->
-    <div id="toastContainer" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+    <div id="toastContainer" aria-live="polite" class="fixed bottom-5 right-5 left-5 sm:left-auto sm:max-w-sm z-[60] space-y-2 pointer-events-none"></div>
 
     <script>
         // Data Per-Kepala Sesuai Tabel Referensi Anda
@@ -1128,7 +1159,7 @@
             canva: {
                 name: "Canva Pro",
                 category: "Tim & Edu Arrangement",
-                badgeText: "✓ Informasi Tersedia",
+                badgeText: "Harga estimasi",
                 badgeClass: "bg-emerald-100 text-emerald-800 border-emerald-200",
                 iconClass: "fa-solid fa-palette text-[#00C4CC]",
                 bgClass: "bg-[#00C4CC]/10",
@@ -1145,7 +1176,7 @@
             chatgpt: {
                 name: "ChatGPT Premium",
                 category: "Team Workspace",
-                badgeText: "✓ Informasi Tersedia",
+                badgeText: "Harga estimasi",
                 badgeClass: "bg-emerald-100 text-emerald-800 border-emerald-200",
                 iconClass: "fa-solid fa-robot text-[#10A37F]",
                 bgClass: "bg-[#10A37F]/10",
@@ -1153,8 +1184,8 @@
                 basePerPersonPrice: 240000 / 10, // Base Rp 24.000 per orang
                 description: "Akses asisten AI terdepan untuk membantu riset akademis, pemecahan masalah, dan ideasi.",
                 features: [
-                    "Akses model GPT-4o & kecepatan prioritas.",
-                    "Analisis data & pembuatan gambar DALL-E.",
+                    "Asisten AI untuk riset dan penulisan.",
+                    "Analisis data & pembuatan gambar.",
                     "Dukungan pengerjaan koding & logika.",
                     "Akses cepat tanpa antrean."
                 ]
@@ -1162,7 +1193,7 @@
             grammarly: {
                 name: "Grammarly Pro",
                 category: "Edu / Business Plan",
-                badgeText: "✓ Informasi Tersedia",
+                badgeText: "Harga estimasi",
                 badgeClass: "bg-emerald-100 text-emerald-800 border-emerald-200",
                 iconClass: "fa-solid fa-pen-nib text-[#05A378]",
                 bgClass: "bg-[#05A378]/10",
@@ -1178,7 +1209,7 @@
             notion: {
                 name: "Notion Pro (Tim)",
                 category: "Plus & Team Workspace",
-                badgeText: "✓ Informasi Tersedia",
+                badgeText: "Harga estimasi",
                 badgeClass: "bg-emerald-100 text-emerald-800 border-emerald-200",
                 iconClass: "fa-solid fa-cube text-plum",
                 bgClass: "bg-plum/10",
@@ -1214,10 +1245,7 @@
             const tool = toolsData[toolKey];
             document.getElementById('simMemberBadge').innerText = members;
 
-            // Faktor Diskon Efisiensi Kuota (Makin banyak anggota, harga per orang makin murah)
-            // Kuota 1: 100%, Kuota 2: 95%, Kuota 3: 90%, Kuota 4: 85%, Kuota 5: 80%
-            const discountFactor = 1 - ((members - 1) * 0.05);
-            const calculatedPerPerson = Math.round(tool.basePerPersonPrice * discountFactor);
+            const calculatedPerPerson = priceFor(toolKey, members).perPerson;
 
             document.getElementById('simTotalPackage').innerText = formatRupiah(tool.officialPrice) + ' / bln';
             document.getElementById('simMembersCountText').innerText = members + ' Orang';
@@ -1261,34 +1289,10 @@
         function syncOrderCalculation() {
             const toolKey = document.getElementById('orderToolSelect').value;
             const members = parseInt(document.getElementById('orderMemberSelect').value);
-            const tool = toolsData[toolKey];
-            
-            // Biaya Total = (Harga Per Kepala × Jumlah Anggota)
-            const subtotal = tool.basePerPersonPrice * members;
-            let discount = 0;
-
             const discountBadge = document.getElementById('orderDiscountBadge');
-            if (members >= 3) {
-                discount = Math.round(subtotal * 0.05);
-                discountBadge.style.display = 'block';
-            } else {
-                discountBadge.style.display = 'none';
-            }
-
-            const total = subtotal - discount;
+            discountBadge.style.display = members >= 3 ? 'block' : 'none';
+            const total = priceFor(toolKey, members).total;
             document.getElementById('orderSummaryTotal').innerText = formatRupiah(total);
-        }
-
-        function handleOrderSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('orderName').value;
-            const email = document.getElementById('orderEmail').value;
-            const toolKey = document.getElementById('orderToolSelect').value;
-            const toolName = toolsData[toolKey].name;
-
-            showToast(`Pemesanan ${toolName} atas nama ${name} berhasil dikirim! Informasi dikirim ke ${email}.`);
-            document.getElementById('orderForm').reset();
-            syncOrderEmailFields();
         }
 
         // MODAL FUNCTIONS
@@ -1313,8 +1317,8 @@
             `;
 
             document.getElementById('modalToolDesc').innerText = tool.description;
-            document.getElementById('modalCampusPrice').innerText = formatRupiah(tool.basePerPersonPrice);
-            document.getElementById('modalOriginalPrice').innerText = `Harga Resmi: ${formatRupiah(tool.officialPrice)}/bln`;
+            document.getElementById('modalCampusPrice').innerText = formatRupiah(priceFor(toolKey, 1).perPerson);
+            document.getElementById('modalOriginalPrice').innerText = `Harga acuan: ${formatRupiah(tool.officialPrice)}/bln`;
 
             const featuresContainer = document.getElementById('modalToolFeatures');
             featuresContainer.innerHTML = tool.features.map(f => `
@@ -1413,7 +1417,228 @@
             }, 4500);
         }
 
+
+        /* ===== ALUR PATUNGAN: PEMBAYARAN, STATUS & NOTIFIKASI (SIMULASI) ===== */
+        const SERVICE_FEE = 4000;           // per anggota per bulan (Milestone 7)
+        const STORE_KEY = 'toolpool_demo_v1';
+        const METHODS = { qris: 'QRIS', va: 'Transfer Bank (Virtual Account)', ewallet: 'E-Wallet' };
+
+        function loadState() {
+            try {
+                const s = JSON.parse(localStorage.getItem(STORE_KEY));
+                if (s && Array.isArray(s.orders) && Array.isArray(s.notifs)) return s;
+            } catch (e) {}
+            return { orders: [], notifs: [] };
+        }
+        let state = loadState();
+        let activeOrderId = null;
+
+        function saveState() {
+            try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+        }
+        function esc(v) {
+            return String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        }
+        function priceFor(toolKey, members) {
+            const base = toolsData[toolKey].basePerPersonPrice;
+            const discount = members >= 3 ? Math.round(base * 0.05) : 0;
+            const perPerson = base - discount + SERVICE_FEE;
+            return { base, discount, fee: SERVICE_FEE, perPerson, total: perPerson * members };
+        }
+        function getOrder(id) { return state.orders.find(o => o.id === id); }
+        function paidCount(o) { return o.members.filter(m => m.paid).length; }
+        function orderStatus(o) {
+            if (o.cancelled) return { text: 'Dibatalkan', cls: 'bg-gray-100 text-gray-700' };
+            if (o.accessSent) return { text: 'Akses terkirim', cls: 'bg-emerald-100 text-emerald-800' };
+            if (paidCount(o) === o.members.length) return { text: 'Lunas, diproses admin', cls: 'bg-blue-100 text-blue-800' };
+            return { text: `Menunggu pembayaran ${paidCount(o)}/${o.members.length}`, cls: 'bg-amber-100 text-amber-800' };
+        }
+
+        /* ----- Notifikasi ----- */
+        function notify(title, body, orderId) {
+            state.notifs.unshift({ title, body, orderId, time: Date.now(), read: false });
+            state.notifs = state.notifs.slice(0, 30);
+            saveState();
+            renderBadges();
+            showToast(esc(title));
+        }
+        function renderBadges() {
+            const unread = state.notifs.filter(n => !n.read).length;
+            document.querySelectorAll('.notif-badge').forEach(b => {
+                b.textContent = unread > 9 ? '9+' : unread;
+                b.classList.toggle('hidden', unread === 0);
+            });
+        }
+        function timeText(t) {
+            return new Date(t).toLocaleString('id-ID', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+        }
+        function openNotifications() {
+            const list = document.getElementById('notifList');
+            list.innerHTML = state.notifs.length ? state.notifs.map(n => `
+                <button onclick="closeModal('notifModal'); openOrder('${esc(n.orderId)}')" class="w-full text-left p-3 rounded-xl border border-lavender ${n.read ? 'bg-white' : 'bg-lavender-soft'}">
+                    <span class="block text-xs font-extrabold text-plum">${esc(n.title)}</span>
+                    <span class="block text-xs text-plum/75 mt-1">${esc(n.body)}</span>
+                    <span class="block text-[10px] text-plum/60 mt-1">${timeText(n.time)} · pratinjau email/WhatsApp</span>
+                </button>`).join('')
+                : '<p class="text-xs text-plum/70 text-center py-6">Belum ada notifikasi.</p>';
+            state.notifs.forEach(n => n.read = true);
+            saveState();
+            renderBadges();
+            openModal('notifModal');
+        }
+
+        /* ----- Pesanan Saya ----- */
+        function openMyOrders() {
+            document.getElementById('ordersList').innerHTML = state.orders.length ? state.orders.map(o => {
+                const s = orderStatus(o);
+                return `
+                <button onclick="closeModal('ordersModal'); openOrder('${esc(o.id)}')" class="w-full text-left p-3 rounded-xl border border-lavender bg-white hover:bg-lavender-light">
+                    <span class="flex justify-between gap-2 text-xs font-extrabold text-plum"><span>${esc(o.id)} · ${esc(o.toolName)}</span><span>${formatRupiah(o.price.total)}</span></span>
+                    <span class="inline-block mt-2 px-2 py-0.5 rounded-full text-[10px] font-bold ${s.cls}">${s.text}</span>
+                </button>`;
+            }).join('') : '<p class="text-xs text-plum/70 text-center py-6">Belum ada pesanan. Isi form pemesanan dulu.</p>';
+            openModal('ordersModal');
+        }
+        function resetDemo() {
+            if (!document.getElementById('resetConfirm').classList.toggle('hidden')) return;
+            state = { orders: [], notifs: [] };
+            saveState();
+            renderBadges();
+            openMyOrders();
+        }
+
+        /* ----- Buat pesanan ----- */
+        function handleOrderSubmit(event) {
+            event.preventDefault();
+            const toolKey = document.getElementById('orderToolSelect').value;
+            const count = parseInt(document.getElementById('orderMemberSelect').value);
+            const name = document.getElementById('orderName').value.trim();
+            const emails = [document.getElementById('orderEmail'), ...document.querySelectorAll('#additionalOrderEmailsFields input')]
+                .map(i => i.value.trim().toLowerCase());
+            const phone = document.getElementById('orderPhone').value.replace(/[\s-]/g, '');
+            const error = document.getElementById('orderError');
+            let message = '';
+            if (!name) message = 'Nama pemesan belum diisi.';
+            else if (new Set(emails).size !== emails.length) message = 'Setiap anggota harus memakai email yang berbeda.';
+            else if (!/^(\+62|62|0)8\d{7,12}$/.test(phone)) message = 'Nomor WhatsApp tidak valid. Contoh: 081234567890.';
+            error.textContent = message;
+            error.classList.toggle('hidden', !message);
+            if (message) return;
+
+            const order = {
+                id: 'TP-' + Date.now().toString(36).toUpperCase().slice(-6),
+                toolName: toolsData[toolKey].name,
+                name, phone,
+                members: emails.map((email, i) => ({ email, label: i === 0 ? name + ' (kamu)' : 'Anggota #' + (i + 1), paid: false })),
+                price: priceFor(toolKey, count),
+                method: 'qris',
+                accessSent: false,
+                cancelled: false
+            };
+            state.orders.unshift(order);
+            notify('Pesanan ' + order.id + ' dibuat', `Halo ${name}, bagianmu ${formatRupiah(order.price.perPerson)} untuk ${order.toolName}. Selesaikan pembayaran agar grup bisa diproses.`, order.id);
+            document.getElementById('orderForm').reset();
+            syncOrderEmailFields();
+            openOrder(order.id);
+        }
+
+        /* ----- Checkout & status ----- */
+        function openOrder(id) {
+            if (!getOrder(id)) return;
+            activeOrderId = id;
+            renderOrder();
+            openModal('checkoutModal');
+        }
+        function renderOrder() {
+            const o = getOrder(activeOrderId);
+            const p = o.price;
+            const allPaid = paidCount(o) === o.members.length;
+            const me = o.members[0];
+            const status = orderStatus(o);
+            const steps = [['Pesanan dibuat', true], ['Semua anggota bayar', allPaid], ['Diverifikasi admin', o.accessSent], ['Akses dikirim', o.accessSent]];
+
+            let action = '';
+            if (o.cancelled) {
+                action = '<p class="text-xs text-plum/70">Pesanan ini sudah dibatalkan.</p>';
+            } else if (!me.paid) {
+                action = `
+                    <h4 class="text-xs font-extrabold text-plum uppercase">Pilih metode pembayaran</h4>
+                    <div class="grid grid-cols-3 gap-2">${Object.entries(METHODS).map(([k, v]) => `
+                        <button onclick="setMethod('${k}')" aria-pressed="${o.method === k}" class="p-2 rounded-xl border text-[11px] font-bold ${o.method === k ? 'bg-purple-brand text-white border-purple-brand' : 'bg-white text-plum border-lavender'}">${v}</button>`).join('')}
+                    </div>
+                    <div class="p-4 rounded-xl border-2 border-dashed border-amber-400 bg-amber-50 text-center">
+                        <i class="fa-solid ${o.method === 'qris' ? 'fa-qrcode' : o.method === 'va' ? 'fa-building-columns' : 'fa-wallet'} text-4xl text-plum/40"></i>
+                        <p class="text-xs font-extrabold text-amber-800 mt-2">SIMULASI ${METHODS[o.method]}</p>
+                        <p class="text-[11px] text-amber-800">Tidak ada kode atau rekening asli. Jangan transfer uang.</p>
+                    </div>
+                    <button onclick="payMember(0)" class="w-full gradient-btn text-white text-sm font-bold py-3 rounded-xl">Simulasikan Bayar ${formatRupiah(p.perPerson)}</button>`;
+            } else if (!allPaid) {
+                action = '<p class="text-xs text-plum/80">Bagianmu sudah lunas. Ingatkan anggota yang belum bayar lewat tombol di atas, tanpa perlu menagih sendiri.</p>';
+            } else if (!o.accessSent) {
+                action = `<p class="text-xs text-plum/80">Semua sudah membayar. Admin akan memverifikasi dan mengirim undangan ke email tiap anggota.</p>
+                    <button onclick="sendAccess()" class="w-full gradient-btn text-white text-sm font-bold py-3 rounded-xl">Simulasikan Admin Mengirim Akses</button>`;
+            } else {
+                action = '<p class="text-xs text-emerald-800 font-bold">Selesai. Tiap anggota menerima undangan di email pribadinya, tanpa berbagi password. (Simulasi)</p>';
+            }
+
+            document.getElementById('checkoutBody').innerHTML = `
+                <div class="pr-8">
+                    <p class="text-[10px] font-extrabold text-amber-700 uppercase">Mode simulasi · bukan transaksi asli</p>
+                    <h3 class="text-xl font-black text-plum font-condensed">${esc(o.id)} · ${esc(o.toolName)}</h3>
+                    <span class="inline-block mt-1 px-2 py-0.5 rounded-full text-[11px] font-bold ${status.cls}">${status.text}</span>
+                </div>
+                <ol class="grid grid-cols-4 gap-1 text-center text-[10px] font-bold">${steps.map(([label, done]) => `
+                    <li class="pt-2 border-t-4 ${done ? 'border-purple-brand text-plum' : 'border-lavender text-plum/50'}">${label}</li>`).join('')}
+                </ol>
+                <dl class="p-3 rounded-xl bg-lavender-soft/60 border border-lavender text-xs text-plum space-y-1">
+                    <div class="flex justify-between"><dt>Estimasi paket per orang</dt><dd>${formatRupiah(p.base)}</dd></div>
+                    <div class="flex justify-between"><dt>Diskon grup</dt><dd>- ${formatRupiah(p.discount)}</dd></div>
+                    <div class="flex justify-between"><dt>Biaya layanan</dt><dd>${formatRupiah(p.fee)}</dd></div>
+                    <div class="flex justify-between font-extrabold border-t border-lavender pt-1"><dt>Per orang / bulan</dt><dd>${formatRupiah(p.perPerson)}</dd></div>
+                    <div class="flex justify-between"><dt>Total grup (${o.members.length} orang)</dt><dd>${formatRupiah(p.total)}</dd></div>
+                </dl>
+                <ul class="space-y-2">${o.members.map((m, i) => `
+                    <li class="flex items-center justify-between gap-2 p-2 rounded-xl border border-lavender text-xs">
+                        <span class="min-w-0"><strong class="block text-plum truncate">${esc(m.label)}</strong><span class="block text-plum/60 truncate">${esc(m.email)}</span></span>
+                        ${m.paid ? '<span class="shrink-0 font-bold text-emerald-700">✔ Lunas</span>'
+                            : o.cancelled || i === 0 ? '<span class="shrink-0 font-bold text-amber-700">Belum bayar</span>'
+                            : `<span class="shrink-0 flex gap-1">
+                                <button onclick="remindMember(${i})" class="px-2 py-1 rounded-lg border border-lavender font-bold text-plum">Ingatkan</button>
+                                <button onclick="payMember(${i})" class="px-2 py-1 rounded-lg border border-dashed border-amber-400 font-bold text-amber-800">Tandai bayar</button>
+                              </span>`}
+                    </li>`).join('')}
+                </ul>
+                ${action}
+                ${!o.cancelled && paidCount(o) === 0 ? '<button onclick="cancelOrder()" class="w-full text-xs font-bold text-plum/60 underline">Batalkan pesanan</button>' : ''}`;
+        }
+        function setMethod(k) { getOrder(activeOrderId).method = k; saveState(); renderOrder(); }
+        function payMember(i) {
+            const o = getOrder(activeOrderId);
+            if (o.cancelled || o.members[i].paid) return;
+            o.members[i].paid = true;
+            notify('Pembayaran diterima (simulasi)', `${o.members[i].email} sudah membayar ${formatRupiah(o.price.perPerson)} untuk ${o.id}.`, o.id);
+            if (paidCount(o) === o.members.length) notify('Grup ' + o.id + ' sudah lunas', 'Semua anggota sudah membayar. Pesanan masuk antrean verifikasi admin.', o.id);
+            renderOrder();
+        }
+        function remindMember(i) {
+            const o = getOrder(activeOrderId);
+            notify('Pengingat bayar disiapkan', `Ke ${o.members[i].email}: "Hai, bagianmu ${formatRupiah(o.price.perPerson)} untuk ${o.toolName} (${o.id}) belum dibayar." (tidak benar-benar dikirim)`, o.id);
+        }
+        function sendAccess() {
+            const o = getOrder(activeOrderId);
+            o.accessSent = true;
+            notify('Akses ' + o.toolName + ' dikirim (simulasi)', `Undangan untuk ${o.id} dikirim ke ${o.members.length} email anggota.`, o.id);
+            renderOrder();
+        }
+        function cancelOrder() {
+            const o = getOrder(activeOrderId);
+            o.cancelled = true;
+            notify('Pesanan ' + o.id + ' dibatalkan', 'Tidak ada tagihan yang perlu dibayar.', o.id);
+            renderOrder();
+        }
+
         window.addEventListener('DOMContentLoaded', () => {
+            renderBadges();
             runSimulation();
             syncOrderEmailFields();
         });
